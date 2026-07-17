@@ -1,0 +1,228 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#000000;
+color:white;
+}
+
+nav{
+width:100%;
+padding:20px 8%;
+background:#111827;
+}
+
+nav h2{
+display:inline-block;
+}
+
+nav ul{
+float:right;
+}
+
+nav ul li{
+display:inline-block;
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+padding:80px 8%;
+}
+
+.left{
+display:inline-block;
+width:55%;
+vertical-align:middle;
+}
+
+.left h1{
+font-size:30px;
+}
+
+.left h2{
+font-size:55px;
+margin:10px 0;
+color:#03B603;
+}
+
+.left h3{
+font-size:25px;
+margin-bottom:15px;
+}
+
+
+button{
+padding:12px 28px;
+border:none;
+background:#03B603;
+color:white;
+border-radius:6px;
+
+}
+
+.right{
+display:inline-block;
+width:40%;
+text-align:center;
+vertical-align:middle;
+}
+.right img{
+    width:600px;
+    height:600px;
+    object-fit:cover;
+    display:block;
+}
+
+section{
+padding:60px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:35px;
+font-size:38px;
+}
+
+.about{
+text-align:center;
+max-width:700px;
+margin:auto;
+line-height:28px;
+}
+#education{
+    width: 100%;
+    margin: 100px auto;
+    text-align: center;
+}
+
+#education h2{
+    font-size: 50px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.education-table{
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #1f1b1b;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.education-table th{
+    background: #00c853;
+    color: white;
+    font-size: 20px;
+    padding: 18px;
+}
+
+.education-table td{
+    color: white;
+    padding: 18px;
+    border: 1px solid #333;
+    font-size: 18px;
+}
+
+.education-table tr:hover{
+    background: #2b2b2b;
+}
+.skills{
+text-align:center;
+}
+
+.box{
+display:inline-block;
+width:170px;
+margin:15px;
+padding:25px;
+background:#211E1E;
+border-radius:12px;
+}
+
+.box i{
+font-size:55px;
+color:#03B603;
+margin-bottom:15px;
+}
+.projects{
+    text-align:center;
+}
+
+.card{
+    display:inline-block;
+    width:320px;
+    margin:20px;
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+    vertical-align:top;
+}
+
+.card img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+    text-align:left;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.card-content p{
+    margin-bottom:20px;
+    line-height:24px;
+    text-align:left;
+}
+
+.card-content a{
+    text-decoration:none;
+    color:#38bdf8;
+    font-weight:bold;
+}
+
+.card-content a i{
+    margin-left:5px;
+}
+
+section p{
+text-align:center;
+margin:10px;
+}
+
+footer{
+background:#211E1E;
+padding:25px;
+text-align:center;
+margin-top:30px;
+}
+
+.menu-icon{
+    display:none;
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+
+
+@media(min_width:0px) and (max_width:500px){
+    .b{
+        display:none
+    }
+}
